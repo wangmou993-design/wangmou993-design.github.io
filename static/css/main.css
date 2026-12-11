@@ -272,12 +272,9 @@ button.badge-link {
         aspect-ratio: 4 / 3;
     }
 
+    /* Phones: no caption overlays on the pictures */
     .project-gallery .carousel-caption {
-        bottom: 1.8rem;
-        max-width: 96%;
-        padding: 0.2rem 0.45rem;
-        font-size: 0.72rem;
-        line-height: 1.1rem;
+        display: none !important;
     }
 }
 
