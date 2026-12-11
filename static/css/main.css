@@ -1,0 +1,389 @@
+@import "./styles.css";
+
+
+:root{
+    --h-title-color:#3948d2;
+}
+
+.header {
+    border-bottom: solid 2px var(--bs-blue);
+    z-index: 10000;
+}
+
+.bg-bottom {
+    background-color: var(--h-title-color);
+}
+
+.top-section {
+    position: relative;
+    padding: 10rem 0;
+    background-position: center;
+    background-size: cover;
+    height: 25rem;
+}
+
+.top-section h2 {
+    font-weight: 400;
+}
+
+.top-section .top-section-content {
+    position: relative;
+    z-index: 1;
+}
+
+.top-section:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+section header h2{
+    font-family: "Kanit", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" !important;
+    color: var(--h-title-color);
+    font-size: 2.3rem;
+    line-height: 4rem;
+}
+
+section .main-body{
+    font-size: 1.3rem;
+    font-weight: 200;
+    line-height: 2.4rem;
+}
+
+
+.bg-gradient-primary-to-secondary-light {
+    background: linear-gradient(45deg, #fcfcfc, #ffffff) !important;
+}
+
+.bg-gradient-primary-to-secondary-gray {
+    background: linear-gradient(45deg, #f0f0f0, #f1f1f1) !important;
+}
+
+
+
+.on-top {
+    position: relative;
+    z-index: 10000;
+}
+
+.top-bg {
+    background-position: center;
+    background-size: fill;
+    width: 100%;
+    height: 100%;
+}
+
+.top-bg::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+
+#avatar {
+    position: relative;
+    height: 0;
+    top:min(-65px,max(-100px,calc(-1*100vw/12)));
+    max-width: 55em;
+    margin: 0 1.5rem 0 0;
+    float: right;
+    z-index: 9000;
+}
+
+#avatar img {
+    height: max(130px,min(200px,calc(100vw/6)));
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+@media screen and (max-width: 991px) {
+    #avatar {
+        margin: 0;
+    }
+}
+
+/* Contact badges at the top of the Home section */
+.profile-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-bottom: 1.5rem;
+}
+
+.badge-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.35rem;
+    background-color: var(--h-title-color);
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 500;
+    line-height: 1.5;
+    text-decoration: none;
+}
+
+.badge-link:hover {
+    background-color: #2b38b0;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* The e-mail badge is a button that copies the address */
+button.badge-link {
+    border: 0;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.badge-copy.copied {
+    background-color: #23895a;
+}
+
+/* Research project cards */
+.research-project {
+    padding: 20px;
+}
+
+.project-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.project-meta {
+    color: #6c757d;
+    font-size: 1.1rem;
+    line-height: 1.8rem;
+    margin-top: -0.75rem;
+    margin-bottom: 1rem;
+}
+
+.project-content {
+    font-size: 1.3rem;
+    font-weight: 200;
+    line-height: 2.4rem;
+    margin-bottom: 15px;
+}
+
+.gray-divider {
+    height: 2px;
+    background-color: #cccccc;
+    margin: 30px 0;
+}
+
+/* Research image galleries (filled in by scripts.js) */
+.project-gallery {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.project-gallery .carousel-inner {
+    border-radius: 0.5rem;
+}
+
+.project-gallery .carousel-item {
+    aspect-ratio: 8 / 5;
+    background-color: #f3f5f9;
+}
+
+.project-gallery .carousel-item img {
+    width: 100%;
+    height: 100%;
+    padding: 0.75rem;
+    object-fit: contain;
+}
+
+.project-gallery .carousel-item video {
+    width: 100%;
+    height: 100%;
+    padding: 0.75rem;
+    object-fit: contain;
+}
+
+/* Indicators and arrows, restyled to stay visible on the light frame */
+.project-gallery .carousel-indicators {
+    bottom: 0.6rem;
+    margin-bottom: 0;
+}
+
+.project-gallery .carousel-indicators [data-bs-target] {
+    width: 2rem;
+    height: 0.35rem;
+    margin-right: 0.35rem;
+    margin-left: 0.35rem;
+    border-radius: 0.2rem;
+    background-color: var(--h-title-color);
+    opacity: 0.35;
+}
+
+.project-gallery .carousel-indicators [data-bs-target].active {
+    opacity: 1;
+}
+
+.project-gallery .carousel-control-prev,
+.project-gallery .carousel-control-next {
+    opacity: 0.9;
+}
+
+.project-gallery .carousel-control-prev-icon,
+.project-gallery .carousel-control-next-icon {
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.85);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 45% 45%;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.2);
+}
+
+.project-gallery .carousel-control-prev-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%233948d2'%3e%3cpath fill-rule='evenodd' d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e");
+}
+
+.project-gallery .carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%233948d2'%3e%3cpath fill-rule='evenodd' d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.project-gallery .carousel-caption {
+    right: auto;
+    bottom: 1.9rem;
+    left: 50%;
+    max-width: 80%;
+    padding: 0.4rem 0.9rem;
+    transform: translateX(-50%);
+    border-radius: 0.5rem;
+    background-color: rgba(0, 0, 0, 0.6);
+    font-size: 1rem;
+    line-height: 1.5rem;
+}
+
+@media screen and (max-width: 768px) {
+    .project-gallery .carousel-item {
+        aspect-ratio: 4 / 3;
+    }
+
+    .project-gallery .carousel-caption {
+        bottom: 1.8rem;
+        max-width: 90%;
+        padding: 0.3rem 0.6rem;
+        font-size: 0.85rem;
+        line-height: 1.25rem;
+    }
+}
+
+/* Language switch: only the text of the current language is shown */
+html[lang="en"] [lang="zh"],
+html[lang="zh"] [lang="en"] {
+    display: none !important;
+}
+
+/* Chinese text: the theme fonts have no Chinese characters,
+   so a Chinese typeface is named as their backup */
+html[lang="zh"] body {
+    font-family: "Mulish", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+
+/* The Chinese slogan and the short section titles break after punctuation
+   only, so that a word is not cut in half on narrow screens */
+html[lang="zh"] .top-section h2,
+html[lang="zh"] section header h2 {
+    word-break: keep-all;
+}
+
+/* Narrow screens: section titles small enough to stay on one line */
+@media screen and (max-width: 575px) {
+    section header h2 {
+        font-size: 1.6rem;
+        line-height: 2.2rem;
+    }
+}
+
+/* Language buttons in the navigation bar */
+.lang-toggle {
+    display: inline-flex;
+    flex-shrink: 0;
+    margin-left: auto;
+    border: 1px solid #d5dae5;
+    border-radius: 999px;
+    background-color: #f3f5f9;
+    overflow: hidden;
+}
+
+.lang-button {
+    padding: 0.3rem 0.8rem;
+    border: 0;
+    background-color: transparent;
+    color: #6c757d;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.lang-button:hover {
+    color: var(--h-title-color);
+}
+
+.lang-button[aria-pressed="true"] {
+    background-color: var(--h-title-color);
+    color: #ffffff;
+}
+
+.lang-button:focus-visible {
+    outline: 2px solid var(--h-title-color);
+    outline-offset: -2px;
+}
+
+/* The menu unfolds from 1200 px (navbar-expand-xl in index.html), because the
+   English menu items do not fit next to the name on narrower screens. */
+@media screen and (min-width: 1200px) {
+    #navbarResponsive {
+        margin-left: auto;
+    }
+
+    .lang-toggle {
+        order: 4;
+    }
+}
+
+/* Narrow screens: show only the language that can be switched to */
+@media screen and (max-width: 1199px) {
+    .lang-button[aria-pressed="true"] {
+        display: none;
+    }
+}
+
+/* Narrow phones: make room for the language button next to the menu button.
+   The menu button shows its icon only. */
+@media screen and (max-width: 575px) {
+    #mainNav .navbar-brand {
+        font-size: 1.1rem;
+    }
+
+    #mainNav .navbar-toggler {
+        padding: 0.6rem 0.75rem;
+    }
+
+    #mainNav .navbar-toggler span {
+        display: none;
+    }
+
+    .lang-toggle {
+        margin-right: 0.5rem;
+    }
+
+    .lang-button {
+        padding: 0.35rem 0.7rem;
+    }
+}
