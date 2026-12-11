@@ -387,3 +387,51 @@ html[lang="zh"] section header h2 {
         padding: 0.35rem 0.7rem;
     }
 }
+
+/* Phones: tighter side padding and smaller type so lines do not wrap
+   after only a few characters */
+@media screen and (max-width: 576px) {
+    .container.px-5 {
+        padding-left: 1.25rem !important;
+        padding-right: 1.25rem !important;
+    }
+
+    section .main-body {
+        font-size: 1.05rem;
+        line-height: 1.8rem;
+    }
+
+    section header h2 {
+        font-size: 1.55rem;
+        line-height: 2.3rem;
+    }
+
+    #home-subtitle {
+        font-size: 1.3rem;
+        line-height: 2rem;
+    }
+
+    .top-section {
+        height: 17rem;
+        padding: 5.5rem 0;
+    }
+
+    .top-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .project-title {
+        font-size: 20px;
+        line-height: 1.4;
+    }
+
+    .project-meta {
+        font-size: 1rem;
+        line-height: 1.6rem;
+    }
+
+    .project-content {
+        font-size: 1.05rem;
+        line-height: 1.8rem;
+    }
+}
